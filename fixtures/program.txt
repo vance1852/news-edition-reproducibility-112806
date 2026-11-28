@@ -1,0 +1,4 @@
+common package Noon { use lead; use public/credit }
+edition West inherits Noon when column == field { prefer west/lead }
+edition East inherits Noon when column == field { prefer east/lead }
+edition City inherits Noon when column == studio { use city/lead }

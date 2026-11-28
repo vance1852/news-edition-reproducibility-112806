@@ -1,0 +1,72 @@
+{
+  "initial": [
+    {
+      "key": "lead",
+      "owner": "public",
+      "file": "assets/public-lead.txt"
+    },
+    {
+      "key": "credit",
+      "owner": "public",
+      "file": "assets/public-credit.txt"
+    },
+    {
+      "key": "lead",
+      "owner": "east",
+      "file": "assets/east-lead.txt"
+    },
+    {
+      "key": "lead",
+      "owner": "city",
+      "file": "assets/city-lead.txt"
+    }
+  ],
+  "previous": [
+    {
+      "package": "West",
+      "column": "field",
+      "selected": [
+        "public/lead",
+        "public/credit"
+      ],
+      "absent": [
+        "west/lead"
+      ],
+      "issued": "west-noon-1"
+    },
+    {
+      "package": "East",
+      "column": "field",
+      "selected": [
+        "east/lead",
+        "public/credit"
+      ],
+      "issued": "east-noon-1"
+    }
+  ],
+  "events": [
+    {
+      "edition": 2,
+      "add": "west/lead",
+      "file": "assets/west-lead.txt"
+    },
+    {
+      "edition": 2,
+      "replace": "city/lead",
+      "file": "assets/city-update.txt"
+    },
+    {
+      "edition": 3,
+      "replace": "public/credit",
+      "file": "assets/public-credit-revision.txt"
+    }
+  ],
+  "verification": {
+    "retainedRawEntries": [
+      "lead",
+      "credit"
+    ],
+    "cacheFrom": "outside-station",
+    "issuedOwner": "desk"
+  }
+}
